@@ -1,290 +1,1224 @@
 <!DOCTYPE html>
-<html lang="ur" dir="rtl">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>اردو کا شجرہ | Urdu Ka Shajra — پرائمری MCQs ٹیسٹ ایپ</title>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>UKS Academy | LAW-GAT Justice Simulator — The Advocate's Challenge</title>
 <style>
-:root{--p:#14532d;--pl:#166534;--ps:#dcfce7;--a:#d97706;--bg:#f4f7f5;--bd:#e5e7eb;--d:#b91c1c;--ds:#fee2e2;--ok:#15803d;--m:#4b5563}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Noto Nastaliq Urdu','Plus Jakarta Sans',sans-serif;background:var(--bg);color:#111827;line-height:1.9}
-body.ltr{direction:ltr;font-family:'Plus Jakarta Sans','Noto Nastaliq Urdu',sans-serif;line-height:1.6}
-.w{max-width:1000px;margin:0 auto;padding:14px}
-header{background:linear-gradient(135deg,var(--p),var(--pl));color:#fff;padding:16px 18px;border-radius:14px;margin-bottom:14px}
-header h1{font-size:1.3rem}header small{opacity:.9}
-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-nav button{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.3);padding:6px 14px;border-radius:99px;cursor:pointer;font:inherit;font-size:.88rem}
-nav button.on{background:#fff;color:var(--p);font-weight:700}
-.c{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:18px;margin-bottom:14px;box-shadow:0 4px 14px rgba(20,83,45,.07)}
-h2{font-size:1.1rem;color:var(--p);margin-bottom:10px}
-.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
-.row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
-.chip,.btn{padding:8px 15px;border-radius:10px;border:1.5px solid var(--bd);background:#fff;cursor:pointer;font:inherit;font-size:.92rem}
-.chip.on{border-color:var(--p);background:var(--ps);color:var(--p);font-weight:700}
-.btn{border:none;background:var(--p);color:#fff;font-weight:600}.btn.o{background:#fff;border:1.5px solid var(--p);color:var(--p)}.btn.d{background:var(--d)}.btn.a{background:var(--a)}.btn.s{padding:5px 10px;font-size:.8rem}
-.sub{border:1.5px solid var(--bd);border-radius:12px;padding:14px;cursor:pointer;background:#fafafa}.sub.on{border-color:var(--p);background:var(--ps)}
-.bd{display:inline-block;padding:2px 10px;border-radius:99px;font-size:.78rem;background:var(--ps);color:var(--p);margin:2px}.bd.w2{background:#fef3c7;color:#92400e}.bd.r{background:var(--ds);color:var(--d)}
-input,select,textarea{width:100%;padding:9px 11px;border:1.5px solid var(--bd);border-radius:10px;font:inherit;margin-top:5px}
-.opt{display:flex;gap:10px;width:100%;text-align:start;padding:12px 14px;margin-bottom:9px;border:1.5px solid var(--bd);border-radius:10px;background:#fff;cursor:pointer;font:inherit}
-.opt.sel{border-color:var(--p);background:var(--ps);font-weight:700}.opt.ok{border-color:var(--ok);background:var(--ps);color:var(--ok);font-weight:700}.opt.no{border-color:var(--d);background:var(--ds);color:var(--d);font-weight:700}
-.ex{margin-top:10px;padding:12px;border-radius:10px;background:#f0f9ff;border-inline-start:4px solid #0284c7;font-size:.92rem}
-.dots{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0}.dots button{width:32px;height:32px;border-radius:8px;border:1px solid var(--bd);background:#fff;cursor:pointer;font:inherit;font-size:.8rem}.dots .cur{background:var(--p);color:#fff}.dots .ans{background:var(--ps)}
-.bar{height:14px;background:var(--bd);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:var(--p)}
-table{width:100%;border-collapse:collapse;font-size:.86rem}th,td{padding:8px;border:1px solid var(--bd);text-align:start}th{background:#f3f4f6}
-.h{display:none!important}.tm{color:var(--d);font-weight:700;background:var(--ds);padding:2px 10px;border-radius:8px}
-footer{text-align:center;font-size:.8rem;color:var(--m);padding:12px}
+  :root {
+    --bg: #0b1220;
+    --surface: #131d31;
+    --surface-2: #1c2942;
+    --border: #2c3e5e;
+    --text: #f8fafc;
+    --muted: #9fb0c7;
+    --gold: #e0b341;
+    --gold-bg: rgba(224, 179, 65, 0.14);
+    --green: #10b981;
+    --green-bg: rgba(16, 185, 129, 0.15);
+    --red: #ef4444;
+    --red-bg: rgba(239, 68, 68, 0.15);
+    --cyan: #38bdf8;
+    --radius: 12px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+  body { background: var(--bg); color: var(--text); min-height: 100vh; display: flex; flex-direction: column; line-height: 1.5; }
+
+  header {
+    background: #080d18;
+    border-bottom: 1px solid var(--gold);
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+  .header-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .logo-badge {
+    width: 44px; height: 44px; border-radius: 10px;
+    background: var(--gold-bg); border: 1.5px solid var(--gold);
+    color: var(--gold); display: grid; place-items: center; font-weight: 800; font-size: 1.1rem;
+  }
+  .brand h1 { font-size: 1.1rem; color: var(--gold); }
+  .brand p { font-size: 0.78rem; color: var(--muted); }
+  .brand a { color: var(--cyan); text-decoration: none; }
+  .brand a:hover { text-decoration: underline; }
+
+  .kpis { display: flex; flex-wrap: wrap; gap: 8px; }
+  .kpi {
+    background: var(--surface); border: 1px solid var(--border);
+    padding: 6px 12px; border-radius: 999px; font-size: 0.82rem;
+  }
+  .kpi strong { color: var(--gold); }
+
+  nav {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 8px 20px;
+    overflow-x: auto;
+  }
+  .nav-inner { max-width: 1220px; margin: 0 auto; display: flex; gap: 6px; }
+  .nav-btn {
+    background: transparent; color: var(--muted); border: 1px solid transparent;
+    padding: 8px 13px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.86rem;
+    white-space: nowrap; transition: 0.15s;
+  }
+  .nav-btn:hover { color: var(--text); background: var(--surface-2); }
+  .nav-btn.active { background: var(--gold); color: #080d18; }
+
+  main { max-width: 1220px; width: 100%; margin: 0 auto; padding: 22px 20px; flex: 1; }
+  .view { display: none; }
+  .view.active { display: block; }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 20px; margin-bottom: 16px;
+  }
+  .card h2, .card h3 { color: var(--gold); margin-bottom: 10px; }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+
+  .btn {
+    background: var(--gold); color: #080d18; border: none;
+    padding: 10px 16px; border-radius: 8px; font-weight: 700; font-size: 0.88rem;
+    cursor: pointer; transition: 0.15s;
+  }
+  .btn:hover:not(:disabled) { filter: brightness(1.06); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-outline { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
+  .btn-ghost { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+  .btn-danger { background: var(--red); color: #fff; }
+
+  .tag {
+    display: inline-block; font-size: 0.74rem; font-weight: 700;
+    padding: 3px 8px; border-radius: 6px; margin-right: 6px; margin-bottom: 6px;
+    background: var(--gold-bg); color: var(--gold); border: 1px solid rgba(224,179,65,0.35);
+  }
+  .tag-cyan { background: rgba(56,189,248,0.14); color: var(--cyan); border-color: rgba(56,189,248,0.35); }
+
+  /* Quiz */
+  .quiz-header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 12px; margin-bottom: 14px;
+  }
+  .timer-box {
+    font-size: 1.05rem; font-weight: 800; color: var(--gold);
+    background: var(--gold-bg); border: 1px solid var(--gold);
+    padding: 6px 14px; border-radius: 8px;
+  }
+  .opt-list { display: grid; gap: 10px; margin: 16px 0; }
+  .opt-btn {
+    width: 100%; text-align: left; background: var(--surface-2); color: var(--text);
+    border: 1px solid var(--border); padding: 13px 15px; border-radius: 10px;
+    cursor: pointer; display: flex; gap: 12px; align-items: flex-start; font-size: 0.95rem;
+  }
+  .opt-btn:hover:not(:disabled) { border-color: var(--gold); }
+  .opt-btn.correct { background: var(--green-bg); border-color: var(--green); }
+  .opt-btn.wrong { background: var(--red-bg); border-color: var(--red); }
+  .opt-key {
+    min-width: 24px; height: 24px; border-radius: 6px;
+    background: rgba(255,255,255,0.08); display: grid; place-items: center; font-weight: 700; font-size: 0.82rem;
+  }
+
+  .explanation {
+    padding: 14px 16px; border-radius: 10px; margin-top: 12px;
+    background: var(--green-bg); border-left: 4px solid var(--green); font-size: 0.92rem;
+  }
+  .explanation.bad { background: var(--red-bg); border-left-color: var(--red); }
+
+  input, select, textarea {
+    width: 100%; background: var(--surface-2); color: var(--text);
+    border: 1px solid var(--border); padding: 10px 12px; border-radius: 8px; font-size: 0.9rem;
+  }
+
+  table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  th, td { border-bottom: 1px solid var(--border); padding: 10px 8px; text-align: left; }
+  th { color: var(--gold); }
+
+  .audit-pass { color: var(--green); font-weight: 700; }
+  .audit-warn { color: var(--gold); font-weight: 700; }
+  .audit-fail { color: var(--red); font-weight: 700; }
+
+  footer {
+    background: #080d18; border-top: 1px solid var(--border);
+    padding: 16px 20px; text-align: center; font-size: 0.82rem; color: var(--muted);
+  }
+  footer a { color: var(--gold); text-decoration: none; }
 </style>
 </head>
 <body>
-<div class="w">
+
 <header>
- <h1>اردو کا شجرہ (Urdu Ka Shajra) <span class="bd" id="cnt"></span></h1>
- <small>بہتر تعلیم، بہتر تیاری، روشن مستقبل — پرائمری MCQs ٹیسٹ پلیٹ فارم (جماعت 3 تا 5)</small>
- <nav id="nav"></nav>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="logo-badge">UKS</div>
+      <div>
+        <h1>UKS Academy — LAW-GAT Justice Simulator</h1>
+        <p>The Advocate's Challenge • <a href="https://www.uksacademy.com" target="_blank" rel="noopener noreferrer">https://www.uksacademy.com</a></p>
+      </div>
+    </div>
+    <div class="kpis">
+      <div class="kpi">Bank Size: <strong id="kpi-bank">0</strong></div>
+      <div class="kpi">Attempted: <strong id="kpi-attempted">0</strong></div>
+      <div class="kpi">Accuracy: <strong id="kpi-acc">0%</strong></div>
+      <div class="kpi">Mistakes: <strong id="kpi-mistakes">0</strong></div>
+    </div>
+  </div>
 </header>
 
-<section id="v-home" class="c">
- <h2>اپنی جماعت، مضمون اور میڈیم منتخب کریں</h2>
- <div class="g">
-  <div><b>طالب علم کا نام:</b><input id="sname" placeholder="علی رضا / Ali Raza"></div>
-  <div><b>موڈ:</b><div class="row" id="modes"></div></div>
- </div>
- <b>جماعت:</b><div class="row" id="cls"></div>
- <b>میڈیم:</b><div class="row" id="meds"></div>
- <b>مضمون:</b><div class="g" id="subs" style="margin:8px 0"></div>
- <div class="row"><button class="btn" onclick="start()">Start Test شروع کریں</button></div>
-</section>
+<nav>
+  <div class="nav-inner">
+    <button class="nav-btn active" data-view="dashboard" onclick="showView('dashboard')">Dashboard</button>
+    <button class="nav-btn" data-view="subjects" onclick="showView('subjects')">Subject Bank</button>
+    <button class="nav-btn" data-view="simulator" onclick="showView('simulator')">Justice Simulator</button>
+    <button class="nav-btn" data-view="review" onclick="showView('review')">Review Mode</button>
+    <button class="nav-btn" data-view="notebook" onclick="showView('notebook')">Incorrect Notebook</button>
+    <button class="nav-btn" data-view="dictionary" onclick="showView('dictionary')">Legal Dictionary</button>
+    <button class="nav-btn" data-view="analytics" onclick="showView('analytics')">Analytics & History</button>
+    <button class="nav-btn" data-view="audit" onclick="showView('audit')">Audit & Authoring</button>
+  </div>
+</nav>
 
-<section id="v-quiz" class="c h">
- <div class="row" style="justify-content:space-between;align-items:center"><b id="qt"></b><span id="qc"></span><span class="tm h" id="tm"></span></div>
- <div class="dots" id="dots"></div>
- <div><span class="bd" id="qtop"></span><span class="bd w2" id="qslo"></span><span class="bd" id="qdf"></span></div>
- <h3 id="qtx" style="margin:10px 0"></h3>
- <div id="opts"></div><div id="fb" class="ex h"></div>
- <div class="row" style="justify-content:space-between;margin-top:14px">
-  <div class="row"><button class="btn o" onclick="go(-1)">پچھلا</button><button class="btn o" onclick="go(1)">اگلا</button></div>
-  <div class="row"><button class="btn o" onclick="show('home')">منسوخ</button><button class="btn a" onclick="submit()">جمع کروائیں</button></div>
- </div>
-</section>
+<main>
+  <!-- DASHBOARD -->
+  <section id="view-dashboard" class="view active">
+    <div class="card">
+      <h2>LAW-GAT Justice Simulator — The Advocate's Challenge</h2>
+      <p class="muted">
+        Original scenario-based, case-reasoning, and statutory practice platform for UKS Academy. Distinguish between official syllabi and historical exam trends; no copyrighted past papers are reproduced.
+      </p>
+      <div style="margin-top:16px; display:flex; flex-wrap:wrap; gap:10px;">
+        <button class="btn" onclick="startSimulation('full', 'Full LAW-GAT Timed Simulation')">Start Timed Simulation</button>
+        <button class="btn btn-outline" onclick="startSimulation('reasoning', 'Case & Scenario Reasoning Challenge')">Case & Scenario Drill</button>
+        <button class="btn btn-ghost" onclick="runAuditAndSwitch()">Run Quality & Duplicate Audit</button>
+      </div>
+    </div>
 
-<section id="v-result" class="c h">
- <h2>نتیجہ (Result)</h2><div id="rs"></div>
- <div class="bar" style="margin:10px 0"><i id="rb"></i></div><div id="weak" class="ex"></div>
- <div class="row"><button class="btn" onclick="start()">دوبارہ</button><button class="btn d" onclick="startWrong()">Wrong Answers Only</button><button class="btn o" onclick="show('home')">ہوم</button></div>
- <div id="rd"></div>
-</section>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Syllabus & Weightage Basis</h3>
+        <p class="muted">
+          Aligned with HEC LAW-GAT public subject structure (CPC, Law of Evidence / QSO, Constitution of Pakistan, PPC, CrPC, Jurisprudence, Professional Ethics, Legal Drafting). Verify active cycle circulars on <a href="https://etc.hec.gov.pk" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);">etc.hec.gov.pk</a>. Verified: 2026-12-17.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Persistent Tracking & History</h3>
+        <p class="muted">
+          Every test session, subject accuracy metric, and incorrect response is saved automatically in browser <code>localStorage</code> with full Review Mode support.
+        </p>
+      </div>
+      <div class="card">
+        <h3>500+ Question Expansion Ready</h3>
+        <p class="muted">
+          Uses a strict JSON schema with automated exact-text and semantic similarity duplicate checks plus a live authoring/import tool in the <strong>Audit & Authoring</strong> tab.
+        </p>
+      </div>
+    </div>
+  </section>
 
-<section id="v-wrong" class="c h">
- <h2>غلط سوالات کی مشق</h2>
- <div class="row"><button class="btn d" onclick="startWrong()">شروع کریں</button><button class="btn o" onclick="sv(K.W,[]);rWrong();badges()">فہرست صاف کریں</button></div>
- <div id="wl"></div>
-</section>
+  <!-- SUBJECT BANK -->
+  <section id="view-subjects" class="view">
+    <div class="card">
+      <h2>Subject-Wise Question Bank</h2>
+      <p class="muted">Filter by subject or launch a focused practice session.</p>
+    </div>
+    <div id="subject-cards" class="grid-3"></div>
+  </section>
 
-<section id="v-student" class="c h">
- <h2>طالب علم ڈیش بورڈ</h2><div class="g" id="stats"></div>
- <div style="overflow-x:auto;margin-top:12px"><table><thead><tr><th>تاریخ</th><th>نام</th><th>جماعت</th><th>مضمون</th><th>میڈیم</th><th>اسکور</th><th>%</th></tr></thead><tbody id="hist"></tbody></table></div>
-</section>
+  <!-- SIMULATOR -->
+  <section id="view-simulator" class="view">
+    <div id="sim-idle" class="card">
+      <h2>Configure Practice or Timed Mock</h2>
+      <div class="grid-2" style="margin-top:12px;">
+        <div>
+          <label class="muted">Subject Filter</label>
+          <select id="sim-subject"></select>
+        </div>
+        <div>
+          <label class="muted">Question Count & Timer (mins)</label>
+          <select id="sim-preset">
+            <option value="5:10">5 Questions • 10 Mins</option>
+            <option value="10:15" selected>10 Questions • 15 Mins</option>
+            <option value="20:30">20 Questions • 30 Mins</option>
+            <option value="100:120">Full 100-Q Mock • 120 Mins</option>
+          </select>
+        </div>
+      </div>
+      <div style="margin-top:14px;">
+        <button class="btn" onclick="launchConfiguredSim()">Launch Session</button>
+      </div>
+    </div>
 
-<section id="v-admin" class="h">
- <div class="c" id="lock"><h2>ایڈمن لاگ اِن</h2><p>ڈیفالٹ پاس کوڈ: <code>1234</code></p><div style="max-width:300px"><input type="password" id="pin"><button class="btn" style="margin-top:8px" onclick="unlock()">ان لاک</button></div></div>
- <div id="adm" class="h">
-  <div class="c"><h2>نئی جماعت / نیا مضمون</h2><div class="g">
-   <div><input id="ncls" placeholder="جماعت ششم"><button class="btn s" onclick="addCls()">جماعت شامل کریں</button></div>
-   <div><input id="nsub" placeholder="اسلامیات"><button class="btn s" onclick="addSub()">مضمون شامل کریں</button></div></div></div>
-  <div class="c"><h2>نیا MCQ</h2><div class="g">
-   <select id="aC"></select><select id="aS"></select>
-   <select id="aM"><option value="urdu">اردو میڈیم</option><option value="english">English Medium</option></select>
-   <select id="aD"><option>Easy</option><option>Medium</option><option>Hard</option></select>
-   <input id="aT" placeholder="موضوع"><input id="aL" placeholder="SLO"></div>
-   <input id="aQ" placeholder="سوال"><div class="g"><input id="o0" placeholder="A"><input id="o1" placeholder="B"><input id="o2" placeholder="C"><input id="o3" placeholder="D"></div>
-   <div class="g"><select id="aK"><option value="0">A</option><option value="1">B</option><option value="2">C</option><option value="3">D</option></select><input id="aE" placeholder="وضاحت"></div>
-   <button class="btn" style="margin-top:10px" onclick="addQ()">محفوظ کریں</button></div>
-  <div class="c"><h2>CSV Import / Backup</h2>
-   <p style="font-size:.85rem"><code>class,subject,medium,topic,slo,difficulty,question,A,B,C,D,correct(0-3),explanation</code></p>
-   <textarea id="csv" rows="3"></textarea>
-   <div class="row"><button class="btn a s" onclick="imp()">CSV امپورٹ</button><button class="btn o s" onclick="bak()">JSON بیک اپ</button><button class="btn d s" onclick="reset()">ری سیٹ</button></div></div>
-  <div class="c"><h2>سوالات (<span id="acount"></span>) — SLO کوریج</h2><div id="cov" style="margin-bottom:10px"></div>
-   <div style="overflow-x:auto"><table><thead><tr><th>#</th><th>SLO</th><th>میڈیم</th><th>سوال</th><th></th></tr></thead><tbody id="atb"></tbody></table></div></div>
- </div>
-</section>
-<footer><b>اردو کا شجرہ</b> — یہ ایک آزاد تعلیمی پریکٹس پلیٹ فارم ہے، سرکاری ایپ نہیں۔</footer>
-</div>
+    <div id="sim-active" class="card" style="display:none;">
+      <div class="quiz-header">
+        <div>
+          <strong id="sim-title" style="color:var(--gold);">Session</strong>
+          <div class="muted">Question <span id="q-num">1</span> / <span id="q-of">1</span> • Score: <span id="q-pts">0</span></div>
+        </div>
+        <div class="timer-box" id="sim-timer">15:00</div>
+      </div>
+
+      <div id="q-meta"></div>
+      <h3 id="q-prompt" style="color:var(--text); margin:10px 0 6px; font-size:1.05rem;"></h3>
+      <div id="q-options" class="opt-list"></div>
+      <div id="q-exp" class="explanation" style="display:none;"></div>
+
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; margin-top:18px;">
+        <button class="btn btn-ghost" onclick="finishSession()">Submit & Finish</button>
+        <div style="display:flex; gap:10px;">
+          <button class="btn btn-outline" id="prev-q-btn" onclick="stepQuestion(-1)">Previous</button>
+          <button class="btn" id="next-q-btn" onclick="stepQuestion(1)">Next</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="sim-result" class="card" style="display:none;">
+      <h2>Session Result</h2>
+      <p id="res-summary" style="font-size:1.15rem; margin:10px 0;"></p>
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <button class="btn" onclick="openReviewFromLastSession()">Enter Review Mode</button>
+        <button class="btn btn-outline" onclick="showView('notebook')">View Incorrect Notebook</button>
+        <button class="btn btn-ghost" onclick="resetSimScreen()">New Session</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEW MODE -->
+  <section id="view-review" class="view">
+    <div class="card">
+      <h2>Review Mode — Detailed Explanations & Trend Notes</h2>
+      <p class="muted">Inspect questions from your latest session or filter all questions in the bank.</p>
+      <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;">
+        <select id="review-filter" style="max-width:300px;" onchange="renderReviewList()">
+          <option value="last">Last Session Questions</option>
+          <option value="all">Entire Question Bank</option>
+        </select>
+      </div>
+    </div>
+    <div id="review-list"></div>
+  </section>
+
+  <!-- INCORRECT NOTEBOOK -->
+  <section id="view-notebook" class="view">
+    <div class="card" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+      <div>
+        <h2>Incorrect-Answer Notebook</h2>
+        <p class="muted">Missed questions saved automatically for targeted revision.</p>
+      </div>
+      <button class="btn btn-danger" onclick="clearMistakes()">Clear Notebook</button>
+    </div>
+    <div id="notebook-list"></div>
+  </section>
+
+  <!-- LEGAL DICTIONARY -->
+  <section id="view-dictionary" class="view">
+    <div class="card">
+      <h2>Legal Terminology Dictionary</h2>
+      <input type="text" id="dict-input" placeholder="Search legal terms, maxims, or procedural concepts..." oninput="renderDictionary()" style="margin-top:10px;" />
+    </div>
+    <div id="dict-list"></div>
+  </section>
+
+  <!-- ANALYTICS & HISTORY -->
+  <section id="view-analytics" class="view">
+    <div class="grid-2">
+      <div class="card">
+        <h2>Subject Accuracy Breakdown</h2>
+        <div id="subject-stats"></div>
+      </div>
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <h2>Test History</h2>
+          <button class="btn btn-danger" onclick="resetAllProgress()">Reset Progress</button>
+        </div>
+        <div style="overflow-x:auto; margin-top:10px;">
+          <table>
+            <thead>
+              <tr><th>Date</th><th>Session</th><th>Score</th><th>%</th></tr>
+            </thead>
+            <tbody id="history-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUDIT & AUTHORING -->
+  <section id="view-audit" class="view">
+    <div class="card">
+      <h2>Automated Quality, Schema & Duplicate Audit</h2>
+      <p class="muted">Checks minimum count (target: 500), exact duplicates, semantic similarity duplicates, 4 options, valid answer keys, explanations, and source-trend labels.</p>
+      <div style="margin-top:12px;">
+        <button class="btn" onclick="renderAudit()">Re-Run Audit</button>
+      </div>
+      <div id="audit-output" style="margin-top:14px;"></div>
+    </div>
+
+    <div class="card">
+      <h2>Add / Validate Original Question (JSON Schema)</h2>
+      <p class="muted">Paste a single JSON question object or an array of objects to test duplicate detection and append to your local bank.</p>
+      <textarea id="json-import-box" rows="7" style="margin-top:10px;" placeholder='{
+  "id": "UKS-LAW-0025",
+  "subject": "Civil Procedure Code",
+  "chapter": "Pleadings",
+  "topic": "Rejection of Plaint",
+  "question": "Original scenario question text...",
+  "options": ["Option A", "Option B", "Option C", "Option D"],
+  "correctIndex": 1,
+  "explanation": "Detailed original legal explanation...",
+  "difficulty": "Medium",
+  "sourceTrend": "Original UKS scenario aligned with public LAW-GAT CPC topics (trend reference, not a past paper)"
+}'></textarea>
+      <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap;">
+        <button class="btn" onclick="importCustomQuestions()">Validate & Add to Bank</button>
+        <button class="btn btn-ghost" onclick="exportBankJSON()">Copy Full JSON Bank</button>
+      </div>
+      <div id="import-status" style="margin-top:10px;"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  UKS Academy • <a href="https://www.uksacademy.com" target="_blank" rel="noopener noreferrer">https://www.uksacademy.com</a> • Original Practice Simulator
+</footer>
+
 <script>
-const INITIAL_QUESTIONS=[];
-    // ===== Auto-generated extra questions: 10 per SLO per medium (seeded, stable IDs) =====
-    (function () {
-      let s = 20260;
-      const R = () => (s = s * 16807 % 2147483647) / 2147483647;
-      const ri = (a, b) => a + Math.floor(R() * (b - a + 1));
-      const sh = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(R() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-      const U = m => m === 'urdu';
-      const X = (m, u, e) => U(m) ? u : e;
-      const gcd = (a, b) => b ? gcd(b, a % b) : a;
-      const out = [];
-      function add(c, sub, slo, tp, d, fn) {
-        ['urdu', 'english'].forEach(m => {
-          const seen = new Set(); let n = 0, t = 0;
-          while (n < 10 && t < 80) {
-            const r = fn(m, t++); if (!r) continue;
-            const [q, a, w, e] = r; if (seen.has(q)) continue;
-            const ws = [...new Set(w.map(String))].filter(x => x !== String(a)).slice(0, 3);
-            if (ws.length < 3) continue;
-            seen.add(q);
-            const o = sh([String(a), ...ws]);
-            out.push({ id: `g_${slo}_${m}_${n}`, class: c, subject: sub, medium: m, topic: tp[U(m) ? 0 : 1], slo, difficulty: d, question: q, options: o, correct: o.indexOf(String(a)), explanation: e });
-            n++;
-          }
-        });
+const VERIFICATION_DATE = "2026-12-17";
+const TARGET_MIN_QUESTIONS = 500;
+
+const SUBJECTS = [
+  "Constitutional Law",
+  "Jurisprudence",
+  "Civil Procedure Code",
+  "Criminal Procedure Code",
+  "Pakistan Penal Code",
+  "Qanun-e-Shahadat",
+  "Professional Ethics",
+  "Legal Drafting"
+];
+
+/* Starter Original Question Bank (Expandable to 500+ items via JSON import or array append) */
+let QUESTION_BANK = [
+  {
+    id: "UKS-CL-001",
+    subject: "Constitutional Law",
+    chapter: "Fundamental Rights",
+    topic: "Freedom of Assembly (Article 16)",
+    question: "A municipal authority bars a peaceful civic gathering solely to avoid routine traffic management without demonstrating public disorder. Which constitutional guarantee is primarily implicated?",
+    options: [
+      "Article 16 right to assemble peacefully subject to reasonable restrictions in the interest of public order",
+      "Article 25 protection against discriminatory taxation",
+      "Article 19A right to access public records",
+      "Article 24 protection of private commercial contracts"
+    ],
+    correctIndex: 0,
+    explanation: "Article 16 of the Constitution of Pakistan, 1973 protects peaceful assembly without arms, permitting only reasonable restrictions imposed by law in the interest of public order.",
+    difficulty: "Medium",
+    sourceTrend: "Original UKS scenario based on public LAW-GAT Constitutional Law syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-CL-002",
+    subject: "Constitutional Law",
+    chapter: "Judicature",
+    topic: "Original Jurisdiction of Supreme Court (Article 184(3))",
+    question: "For the Supreme Court to entertain a direct petition under Article 184(3), what two elements must coincide?",
+    options: [
+      "A question of public importance and enforcement of a Fundamental Right",
+      "Prior dismissal by a Civil Court and a decree exceeding PKR 5 million",
+      "An international treaty dispute and federal cabinet consent",
+      "A pending review petition and a provincial ordinance"
+    ],
+    correctIndex: 0,
+    explanation: "Article 184(3) requires both a question of public importance and a nexus with the enforcement of Fundamental Rights under Part II, Chapter 1.",
+    difficulty: "Easy",
+    sourceTrend: "Original UKS question based on public LAW-GAT Constitution syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-CL-003",
+    subject: "Constitutional Law",
+    chapter: "High Court Jurisdiction",
+    topic: "Writ of Quo Warranto (Article 199)",
+    question: "A citizen challenges a person's legal entitlement to occupy a statutory public board seat without lawful authority. Which remedy under Article 199 fits this challenge?",
+    options: ["Certiorari", "Quo Warranto", "Habeas Corpus", "Mandamus"],
+    correctIndex: 1,
+    explanation: "Quo warranto under Article 199(1)(b)(ii) tests the validity of a claim to hold a public office.",
+    difficulty: "Easy",
+    sourceTrend: "Original UKS question based on public LAW-GAT Constitution syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-JR-001",
+    subject: "Jurisprudence",
+    chapter: "Analytical Positivism",
+    topic: "Command Theory of Law",
+    question: "In classical analytical jurisprudence associated with John Austin, positive law is fundamentally characterized as:",
+    options: [
+      "A command of a political sovereign backed by sanction",
+      "An uncodified moral consensus of religious scholars",
+      "A non-binding custom of merchant guilds",
+      "A sociological survey of judicial preferences"
+    ],
+    correctIndex: 0,
+    explanation: "Austin's command theory defines law as commands set by a sovereign superior to politically inferior subjects, enforced by the threat of sanction.",
+    difficulty: "Easy",
+    sourceTrend: "Original UKS question based on public LAW-GAT English Jurisprudence syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-JR-002",
+    subject: "Jurisprudence",
+    chapter: "Judicial Precedent",
+    topic: "Ratio Decidendi vs. Obiter Dicta",
+    question: "During a commercial appeal, a judge observes how future legislation might clarify e-commerce taxation, though the dispute turns strictly on agency authority. That remark is:",
+    options: ["Ratio decidendi", "Obiter dictum", "Res judicata", "Binding stare decisis"],
+    correctIndex: 1,
+    explanation: "Obiter dicta are remarks made in passing that are not necessary to the legal holding of the case and do not carry binding precedential force.",
+    difficulty: "Medium",
+    sourceTrend: "Original UKS scenario based on public LAW-GAT Jurisprudence syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-JR-003",
+    subject: "Jurisprudence",
+    chapter: "Sources of Islamic Law",
+    topic: "Usul al-Fiqh Hierarchy",
+    question: "In classical Usul al-Fiqh, analogical deduction extending a ruling from an established text to a new case sharing the effective cause (illah) is known as:",
+    options: ["Qiyas", "Istihsan", "Urf", "Mubah"],
+    correctIndex: 0,
+    explanation: "Qiyas is analogical reasoning connecting a new situation to an authoritative textual precedent via a common underlying legal cause (illah).",
+    difficulty: "Easy",
+    sourceTrend: "Original UKS question based on public LAW-GAT Islamic Jurisprudence syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-CPC-001",
+    subject: "Civil Procedure Code",
+    chapter: "Bar to Further Suits",
+    topic: "Res Judicata (Section 11 CPC)",
+    question: "X sues Y for possession of a plot based on a sale deed and loses on merits after full adjudication. X later sues Y again for possession of the same plot on the same sale deed. Which bar applies?",
+    options: ["Res judicata under Section 11", "Commission for local inspection under Section 75", "Return of plaint under Order VII Rule 10", "Inherent powers under Section 151"],
+    correctIndex: 0,
+    explanation: "Section 11 CPC bars a subsequent suit on a matter directly and substantially in issue that was heard and finally decided between the same parties by a competent court.",
+    difficulty: "Medium",
+    sourceTrend: "Original UKS scenario based on public LAW-GAT CPC syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-CPC-002",
+    subject: "Civil Procedure Code",
+    chapter: "Plaints",
+    topic: "Rejection of Plaint (Order VII Rule 11)",
+    question: "At a preliminary stage, a civil court finds that a plaint discloses no cause of action and the plaintiff fails to cure deficient court fee within granted time. The appropriate order is:",
+    options: ["Rejection of the plaint under Order VII Rule 11", "Ex-parte decree under Order IX Rule 6", "Reference to High Court under Section 113", "Review under Order XLVII Rule 1"],
+    correctIndex: 0,
+    explanation: "Order VII Rule 11 enumerates mandatory grounds for rejecting a plaint, including absence of a cause of action or failure to supply requisite stamp/court fee.",
+    difficulty: "Medium",
+    sourceTrend: "Original UKS scenario based on public LAW-GAT CPC syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-CPC-003",
+    subject: "Civil Procedure Code",
+    chapter: "Interlocutory Orders",
+    topic: "Temporary Injunctions (Order XXXIX)",
+    question: "Which set of elements is classically examined when considering a temporary injunction application under Order XXXIX Rules 1 and 2 CPC?",
+    options: [
+      "Prima facie case, balance of convenience, and irreparable injury",
+      "Double jeopardy, alibi, and confession",
+      "Limitation expiry, res sub judice, and abatement",
+      "Summoning of jury, framing of charge, and sentence"
+    ],
+    correctIndex: 0,
+    explanation: "Courts evaluating temporary injunctions look to a prima facie arguable case, balance of convenience, and likelihood of irreparable loss if relief is withheld.",
+    difficulty: "Easy",
+    sourceTrend: "Original UKS question based on public LAW-GAT CPC syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-CRPC-001",
+    subject: "Criminal Procedure Code",
+    chapter: "Information to Police",
+    topic: "Non-Registration of FIR (Section 22-A)",
+    question: "A complainant alleges commission of a cognizable offence and submits a written report to the local SHO, who refuses to register an FIR. Which forum hears a petition seeking directions under Section 22-A(6) CrPC?",
+    options: [
+      "Ex-Officio Justice of Peace",
+      "Civil Judge Class III",
+      "Election Tribunal",
+      "Registrar of Companies"
+    ],
+    correctIndex: 0,
+    explanation: "Section 22-A(6) CrPC empowers an Ex-Officio Justice of Peace to examine grievances concerning refusal or failure to register an FIR in cognizable cases.",
+    difficulty: "Medium",
+    sourceTrend: "Original UKS scenario based on public LAW-GAT CrPC syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-CRPC-002",
+    subject: "Criminal Procedure Code",
+    chapter: "Remand",
+    topic: "Police Custody Limit (Section 167)",
+    question: "Under Section 167 CrPC, what is the maximum total period of physical/police remand a Magistrate may authorize in a case?",
+    options: ["3 days", "7 days", "15 days", "45 days"],
+    correctIndex: 2,
+    explanation: "Section 167(2) CrPC caps total police custody remand at 15 days in the whole.",
+    difficulty: "Easy",
+    sourceTrend: "Original UKS question based on public LAW-GAT CrPC syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-CRPC-003",
+    subject: "Criminal Procedure Code",
+    chapter: "High Court Powers",
+    topic: "Inherent Jurisdiction (Section 561-A)",
+    question: "Which provision of the Code of Criminal Procedure saves the inherent power of the High Court to prevent abuse of court process or secure the ends of justice?",
+    options: ["Section 340", "Section 426", "Section 497", "Section 561-A"],
+    correctIndex: 3,
+    explanation: "Section 561-A CrPC preserves the High Court's inherent powers to prevent abuse of legal process and secure justice.",
+    difficulty: "Easy",
+    sourceTrend: "Original UKS question based on public LAW-GAT CrPC syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-PPC-001",
+    subject: "Pakistan Penal Code",
+    chapter: "Offences Affecting Human Body",
+    topic: "Qatl-i-Amd (Section 300)",
+    question: "An assailant aims a firearm at a victim's chest from close range intending to cause death, firing and killing the victim instantly. Under the PPC, this squarely attracts:",
+    options: ["Qatl-i-Amd", "Qatl-i-Khata", "Mere wrongful restraint", "Public nuisance"],
+    correctIndex: 0,
+    explanation: "Causing death with intention of causing death or by an act ordinarily likely to cause death falls under Qatl-i-Amd (Section 300 PPC).",
+    difficulty: "Easy",
+    sourceTrend: "Original UKS scenario based on public LAW-GAT PPC syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-PPC-002",
+    subject: "Pakistan Penal Code",
+    chapter: "General Exceptions",
+    topic: "Private Defence",
+    question: "Under the general exceptions framework of the PPC, the right of private defence is:",
+    options: [
+      "Subject to statutory limits and not broader than reasonably necessary to avert harm",
+      "Available as a license for pre-planned retaliation after threat ends",
+      "Excluded whenever public authorities cannot immediately intervene",
+      "Limited strictly to defense of immovable land only"
+    ],
+    correctIndex: 0,
+    explanation: "Private defence under PPC Chapter IV is protective rather than retaliatory and is bounded by statutory proportionality and necessity rules.",
+    difficulty: "Medium",
+    sourceTrend: "Original UKS question based on public LAW-GAT PPC syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-QSO-001",
+    subject: "Qanun-e-Shahadat",
+    chapter: "Confessions",
+    topic: "Confession to Police Officer (Article 38)",
+    question: "While held in police lockup, an accused orally confesses to a theft before the investigating officer with no Magistrate present. Under Article 38 of the Qanun-e-Shahadat Order, 1984:",
+    options: [
+      "The confession cannot be proved against the accused person",
+      "It is conclusive proof without any statutory bar",
+      "It binds co-accused automatically as substantive proof",
+      "It is admissible simply because it was recorded in a police diary"
+    ],
+    correctIndex: 0,
+    explanation: "Article 38 QSO prohibits proving a confession made to a police officer against a person accused of an offence.",
+    difficulty: "Easy",
+    sourceTrend: "Original UKS scenario based on public LAW-GAT QSO syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-QSO-002",
+    subject: "Qanun-e-Shahadat",
+    chapter: "Burden of Proof",
+    topic: "General Burden (Article 117)",
+    question: "Under Article 117 of the Qanun-e-Shahadat Order, 1984, who bears the burden of proving a fact upon which a party asks the court to give judgment regarding a legal right or liability?",
+    options: [
+      "The person who desires the court to give judgment on those asserted facts",
+      "Always the defendant regardless of pleadings",
+      "The court clerk prior to framing issues",
+      "None, unless both parties waive proof"
+    ],
+    correctIndex: 0,
+    explanation: "Article 117 places the burden of proof on whoever desires a court to give judgment dependent on facts they assert.",
+    difficulty: "Easy",
+    sourceTrend: "Original UKS question based on public LAW-GAT QSO syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-QSO-003",
+    subject: "Qanun-e-Shahadat",
+    chapter: "Statements by Persons Not Called as Witnesses",
+    topic: "Dying Declaration (Article 46(1))",
+    question: "A person fatally injured makes a statement explaining the circumstances leading to their fatal injury before dying. This is relevant under:",
+    options: ["Article 46(1) QSO", "Section 115 CPC", "Article 19 Constitution", "Rule 134 Bar Council Rules"],
+    correctIndex: 0,
+    explanation: "Article 46(1) QSO makes statements by a deceased person relevant when they relate to the cause of death or circumstances of the transaction resulting in death.",
+    difficulty: "Easy",
+    sourceTrend: "Original UKS question based on public LAW-GAT QSO syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-PE-001",
+    subject: "Professional Ethics",
+    chapter: "Canons of Professional Conduct",
+    topic: "Conflict of Interest",
+    question: "An advocate previously advised Client A confidentially on a land dispute and is now asked by Party B to sue Client A over the same land. What is the ethical duty?",
+    options: [
+      "Decline the representation due to conflict of interest and confidentiality duties",
+      "Accept the brief and use confidential notes from Client A's file",
+      "Represent both sides simultaneously if both pay fees",
+      "File the suit under a relative's name without disclosure"
+    ],
+    correctIndex: 0,
+    explanation: "Advocates must avoid conflicting interests and preserve client confidences under the Canons of Professional Conduct and Etiquette.",
+    difficulty: "Easy",
+    sourceTrend: "Original UKS scenario based on public LAW-GAT Professional Ethics syllabus (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-LD-001",
+    subject: "Legal Drafting",
+    chapter: "Pleadings",
+    topic: "Material Facts vs. Evidence",
+    question: "In drafting a civil plaint or written statement, which drafting standard aligns with pleading rules?",
+    options: [
+      "State material facts concisely without pleading evidence or lengthy legal argument",
+      "Include full verbatim transcripts of future witnesses in every paragraph",
+      "Omit the relief sought so the court can guess remedies",
+      "Use abusive remarks against opposing counsel to show vigor"
+    ],
+    correctIndex: 0,
+    explanation: "Pleadings should state concise material facts on which a party relies for claim or defence, not the evidence by which those facts are to be proved.",
+    difficulty: "Easy",
+    sourceTrend: "Original UKS question based on civil pleading and legal drafting practice (verified 2026-12-17)"
+  },
+  {
+    id: "UKS-LD-002",
+    subject: "Legal Drafting",
+    chapter: "Structure of Pleadings",
+    topic: "Prayer Clause",
+    question: "In a civil plaint, which part specifically sets forth the exact remedies or reliefs requested from the court?",
+    options: ["The prayer clause", "The cause-title caption", "The index of documents", "The power of attorney endorsement"],
+    correctIndex: 0,
+    explanation: "The prayer clause states the specific reliefs claimed by the plaintiff (such as declaration, injunction, recovery, or costs).",
+    difficulty: "Easy",
+    sourceTrend: "Original UKS question based on legal drafting conventions (verified 2026-12-17)"
+  }
+];
+
+const DICTIONARY = [
+  { term: "Res Judicata", def: "Doctrine barring re-litigation of a matter finally decided on merits between the same parties by a competent court (CPC Sec. 11)." },
+  { term: "Res Sub Judice", def: "Stay of a later suit where the matter in issue is directly and substantially in issue in a previously instituted pending suit (CPC Sec. 10)." },
+  { term: "Ratio Decidendi", def: "The legal principle essential to a court's decision that forms binding precedent under stare decisis." },
+  { term: "Obiter Dicta", def: "Judicial remarks made in passing that are not necessary to the decision and lack binding force." },
+  { term: "Mens Rea", def: "Mental element or criminal intent required for an offence where applicable." },
+  { term: "Actus Reus", def: "Physical act, omission, or state of affairs constituting the external element of an offence." },
+  { term: "Audi Alteram Partem", def: "Rule of natural justice requiring that no party be condemned without a fair opportunity to be heard." },
+  { term: "Quo Warranto", def: "Constitutional writ inquiring into the legal authority by which a person holds or claims a public office." },
+  { term: "Prima Facie", def: "Sufficient on initial view to establish a fact or raise a presumption unless rebutted." },
+  { term: "Dying Declaration", def: "Statement by a person who has died regarding the cause of death or circumstances of the fatal transaction (QSO Art. 46(1))." }
+];
+
+/* Persistent State */
+const STORAGE_KEY = "uks_lawgat_simulator_v1";
+let state = loadState();
+
+function loadState() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(STORAGE_KEY));
+    if (raw && typeof raw === "object") {
+      return {
+        attempted: raw.attempted || 0,
+        correct: raw.correct || 0,
+        bySubject: raw.bySubject || {},
+        mistakes: Array.isArray(raw.mistakes) ? raw.mistakes : [],
+        history: Array.isArray(raw.history) ? raw.history : [],
+        lastSession: Array.isArray(raw.lastSession) ? raw.lastSession : [],
+        customQuestions: Array.isArray(raw.customQuestions) ? raw.customQuestions : []
+      };
+    }
+  } catch (e) {}
+  return { attempted: 0, correct: 0, bySubject: {}, mistakes: [], history: [], lastSession: [], customQuestions: [] };
+}
+
+if (state.customQuestions.length) {
+  QUESTION_BANK = [...QUESTION_BANK, ...state.customQuestions];
+}
+
+function saveState() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  refreshKPIs();
+}
+
+function refreshKPIs() {
+  document.getElementById("kpi-bank").textContent = QUESTION_BANK.length;
+  document.getElementById("kpi-attempted").textContent = state.attempted;
+  const pct = state.attempted ? Math.round((state.correct / state.attempted) * 100) : 0;
+  document.getElementById("kpi-acc").textContent = pct + "%";
+  document.getElementById("kpi-mistakes").textContent = state.mistakes.length;
+}
+
+function showView(name) {
+  document.querySelectorAll(".view").forEach(el => el.classList.remove("active"));
+  document.getElementById("view-" + name).classList.add("active");
+  document.querySelectorAll(".nav-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.view === name);
+  });
+
+  if (name === "subjects") renderSubjectCards();
+  if (name === "review") renderReviewList();
+  if (name === "notebook") renderNotebook();
+  if (name === "dictionary") renderDictionary();
+  if (name === "analytics") renderAnalytics();
+  if (name === "audit") renderAudit();
+}
+
+/* Subject Bank */
+function renderSubjectCards() {
+  const wrap = document.getElementById("subject-cards");
+  wrap.innerHTML = SUBJECTS.map(sub => {
+    const qs = QUESTION_BANK.filter(q => q.subject === sub);
+    const st = state.bySubject[sub] || { a: 0, c: 0 };
+    const acc = st.a ? Math.round((st.c / st.a) * 100) : 0;
+    return `
+      <div class="card">
+        <span class="tag">${qs.length} MCQs</span>
+        <span class="tag tag-cyan">Accuracy: ${acc}%</span>
+        <h3 style="margin-top:8px;">${esc(sub)}</h3>
+        <p class="muted">Practice original questions in ${esc(sub)}.</p>
+        <div style="margin-top:14px;">
+          <button class="btn btn-outline" onclick="startSubjectSession('${escJs(sub)}')">Practice Subject</button>
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+function populateSubjectSelect() {
+  const sel = document.getElementById("sim-subject");
+  sel.innerHTML = `<option value="ALL">All Subjects (Mixed)</option>` + SUBJECTS.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join("");
+}
+
+/* Simulator Engine */
+let session = { title: "", questions: [], idx: 0, answers: {}, secondsLeft: 900, timer: null, recorded: {} };
+
+function startSubjectSession(sub) {
+  const pool = QUESTION_BANK.filter(q => q.subject === sub);
+  beginSession(pool, `${sub} Practice`, Math.max(5, pool.length) * 60);
+  showView("simulator");
+}
+
+function startSimulation(mode, label) {
+  let pool = [...QUESTION_BANK];
+  if (mode === "reasoning") {
+    const filtered = pool.filter(q => /scenario|case|client|assailant|complainant|judge|court/i.test(q.question));
+    if (filtered.length) pool = filtered;
+  }
+  beginSession(shuffle(pool).slice(0, Math.min(10, pool.length)), label, 15 * 60);
+  showView("simulator");
+}
+
+function launchConfiguredSim() {
+  const sub = document.getElementById("sim-subject").value;
+  const [countStr, minsStr] = document.getElementById("sim-preset").value.split(":");
+  const count = parseInt(countStr, 10);
+  const secs = parseInt(minsStr, 10) * 60;
+
+  let pool = sub === "ALL" ? [...QUESTION_BANK] : QUESTION_BANK.filter(q => q.subject === sub);
+  if (!pool.length) {
+    alert("No questions available for this filter yet.");
+    return;
+  }
+  beginSession(shuffle(pool).slice(0, Math.min(count, pool.length)), sub === "ALL" ? "Custom Mixed Simulation" : `${sub} Simulation`, secs);
+}
+
+function beginSession(questions, title, seconds) {
+  clearInterval(session.timer);
+  session = {
+    title,
+    questions,
+    idx: 0,
+    answers: {},
+    secondsLeft: seconds,
+    timer: null,
+    recorded: {}
+  };
+  document.getElementById("sim-idle").style.display = "none";
+  document.getElementById("sim-result").style.display = "none";
+  document.getElementById("sim-active").style.display = "block";
+  document.getElementById("sim-title").textContent = title;
+  renderTimer();
+  renderSimQuestion();
+
+  session.timer = setInterval(() => {
+    session.secondsLeft--;
+    renderTimer();
+    if (session.secondsLeft <= 0) {
+      clearInterval(session.timer);
+      finishSession();
+    }
+  }, 1000);
+}
+
+function renderTimer() {
+  const m = String(Math.floor(Math.max(0, session.secondsLeft) / 60)).padStart(2, "0");
+  const s = String(Math.max(0, session.secondsLeft) % 60).padStart(2, "0");
+  document.getElementById("sim-timer").textContent = `${m}:${s}`;
+}
+
+function renderSimQuestion() {
+  const q = session.questions[session.idx];
+  document.getElementById("q-num").textContent = session.idx + 1;
+  document.getElementById("q-of").textContent = session.questions.length;
+
+  const score = Object.entries(session.answers).reduce((acc, [i, val]) => {
+    return acc + (val === session.questions[Number(i)].correctIndex ? 1 : 0);
+  }, 0);
+  document.getElementById("q-pts").textContent = score;
+
+  document.getElementById("q-meta").innerHTML = `
+    <span class="tag">${esc(q.subject)}</span>
+    <span class="tag tag-cyan">${esc(q.chapter)} • ${esc(q.topic)}</span>
+    <span class="tag">${esc(q.difficulty)}</span>
+  `;
+  document.getElementById("q-prompt").textContent = q.question;
+
+  const chosen = session.answers[session.idx];
+  const keys = ["A", "B", "C", "D"];
+  document.getElementById("q-options").innerHTML = q.options.map((opt, i) => {
+    let cls = "opt-btn";
+    if (chosen !== undefined) {
+      if (i === q.correctIndex) cls += " correct";
+      else if (i === chosen) cls += " wrong";
+    }
+    return `
+      <button class="${cls}" ${chosen !== undefined ? "disabled" : ""} onclick="chooseOption(${i})">
+        <span class="opt-key">${keys[i]}</span>
+        <span>${esc(opt)}</span>
+      </button>
+    `;
+  }).join("");
+
+  const expEl = document.getElementById("q-exp");
+  if (chosen !== undefined) {
+    const ok = chosen === q.correctIndex;
+    expEl.style.display = "block";
+    expEl.className = "explanation" + (ok ? "" : " bad");
+    expEl.innerHTML = `<strong>${ok ? "Correct" : "Incorrect"}:</strong> ${esc(q.explanation)}<div class="muted" style="margin-top:6px;">Trend Note: ${esc(q.sourceTrend)}</div>`;
+  } else {
+    expEl.style.display = "none";
+  }
+
+  document.getElementById("prev-q-btn").disabled = session.idx === 0;
+  document.getElementById("next-q-btn").textContent = session.idx === session.questions.length - 1 ? "Finish" : "Next";
+}
+
+function chooseOption(optIdx) {
+  if (session.answers[session.idx] !== undefined) return;
+  session.answers[session.idx] = optIdx;
+  const q = session.questions[session.idx];
+  const ok = optIdx === q.correctIndex;
+
+  if (!session.recorded[session.idx]) {
+    session.recorded[session.idx] = true;
+    state.attempted++;
+    if (!state.bySubject[q.subject]) state.bySubject[q.subject] = { a: 0, c: 0 };
+    state.bySubject[q.subject].a++;
+    if (ok) {
+      state.correct++;
+      state.bySubject[q.subject].c++;
+    } else if (!state.mistakes.some(m => m.id === q.id)) {
+      state.mistakes.unshift(q);
+    }
+    saveState();
+  }
+  renderSimQuestion();
+}
+
+function stepQuestion(delta) {
+  const next = session.idx + delta;
+  if (next >= 0 && next < session.questions.length) {
+    session.idx = next;
+    renderSimQuestion();
+  } else if (delta > 0) {
+    finishSession();
+  }
+}
+
+function finishSession() {
+  clearInterval(session.timer);
+  const total = session.questions.length;
+  let score = 0;
+  const reviewItems = session.questions.map((q, i) => {
+    const picked = session.answers[i];
+    const isCorrect = picked === q.correctIndex;
+    if (isCorrect) score++;
+    return { q, picked, isCorrect };
+  });
+
+  state.lastSession = reviewItems;
+  const pct = total ? Math.round((score / total) * 100) : 0;
+  state.history.unshift({
+    date: new Date().toISOString().slice(0, 10),
+    title: session.title,
+    score: `${score}/${total}`,
+    pct
+  });
+  saveState();
+
+  document.getElementById("sim-active").style.display = "none";
+  document.getElementById("sim-result").style.display = "block";
+  document.getElementById("res-summary").textContent = `${session.title}: Scored ${score} out of ${total} (${pct}%).`;
+}
+
+function resetSimScreen() {
+  document.getElementById("sim-result").style.display = "none";
+  document.getElementById("sim-active").style.display = "none";
+  document.getElementById("sim-idle").style.display = "block";
+}
+
+/* Review, Notebook, Dictionary, Analytics */
+function openReviewFromLastSession() {
+  document.getElementById("review-filter").value = "last";
+  showView("review");
+}
+
+function renderReviewList() {
+  const mode = document.getElementById("review-filter").value;
+  const items = mode === "last"
+    ? state.lastSession
+    : QUESTION_BANK.map(q => ({ q, picked: undefined, isCorrect: undefined }));
+
+  const wrap = document.getElementById("review-list");
+  if (!items.length) {
+    wrap.innerHTML = `<div class="card"><p class="muted">No items available in this review view yet.</p></div>`;
+    return;
+  }
+
+  wrap.innerHTML = items.map(({ q, picked, isCorrect }) => `
+    <div class="card">
+      <span class="tag">${esc(q.subject)}</span>
+      <span class="tag tag-cyan">${esc(q.topic)}</span>
+      ${isCorrect !== undefined ? `<span class="tag">${isCorrect ? "Answered Correctly" : picked !== undefined ? "Answered Incorrectly" : "Unanswered"}</span>` : ""}
+      <h3 style="color:var(--text); margin:8px 0;">${esc(q.question)}</h3>
+      <p style="color:var(--green); font-size:0.9rem;"><strong>Correct Option:</strong> ${esc(q.options[q.correctIndex])}</p>
+      <p style="margin-top:6px; font-size:0.9rem;"><strong>Explanation:</strong> ${esc(q.explanation)}</p>
+      <p class="muted" style="margin-top:6px;"><strong>Trend Basis:</strong> ${esc(q.sourceTrend)}</p>
+    </div>
+  `).join("");
+}
+
+function renderNotebook() {
+  const wrap = document.getElementById("notebook-list");
+  if (!state.mistakes.length) {
+    wrap.innerHTML = `<div class="card"><p class="muted">No incorrect questions saved yet.</p></div>`;
+    return;
+  }
+  wrap.innerHTML = state.mistakes.map(q => `
+    <div class="card">
+      <span class="tag">${esc(q.subject)}</span>
+      <span class="tag tag-cyan">${esc(q.topic)}</span>
+      <h3 style="color:var(--text); margin:8px 0;">${esc(q.question)}</h3>
+      <p style="color:var(--green); font-size:0.9rem;"><strong>Correct Answer:</strong> ${esc(q.options[q.correctIndex])}</p>
+      <p style="margin-top:6px; font-size:0.9rem;"><strong>Explanation:</strong> ${esc(q.explanation)}</p>
+    </div>
+  `).join("");
+}
+
+function clearMistakes() {
+  state.mistakes = [];
+  saveState();
+  renderNotebook();
+}
+
+function renderDictionary() {
+  const term = (document.getElementById("dict-input").value || "").trim().toLowerCase();
+  const list = DICTIONARY.filter(d => !term || d.term.toLowerCase().includes(term) || d.def.toLowerCase().includes(term));
+  document.getElementById("dict-list").innerHTML = list.map(d => `
+    <div class="card">
+      <h3>${esc(d.term)}</h3>
+      <p class="muted">${esc(d.def)}</p>
+    </div>
+  `).join("") || `<div class="card"><p class="muted">No matching terms found.</p></div>`;
+}
+
+function renderAnalytics() {
+  document.getElementById("subject-stats").innerHTML = SUBJECTS.map(sub => {
+    const s = state.bySubject[sub] || { a: 0, c: 0 };
+    const pct = s.a ? Math.round((s.c / s.a) * 100) : 0;
+    return `<div style="margin-bottom:10px;"><strong>${esc(sub)}:</strong> ${pct}% (${s.c}/${s.a} attempted)</div>`;
+  }).join("");
+
+  const tbody = document.getElementById("history-tbody");
+  tbody.innerHTML = state.history.length
+    ? state.history.map(h => `<tr><td>${esc(h.date)}</td><td>${esc(h.title)}</td><td>${esc(h.score)}</td><td>${h.pct}%</td></tr>`).join("")
+    : `<tr><td colspan="4" class="muted">No completed sessions recorded yet.</td></tr>`;
+}
+
+function resetAllProgress() {
+  if (!confirm("Reset all progress, history, and notebook entries?")) return;
+  const keptCustom = state.customQuestions;
+  state = { attempted: 0, correct: 0, bySubject: {}, mistakes: [], history: [], lastSession: [], customQuestions: keptCustom };
+  saveState();
+  renderAnalytics();
+}
+
+/* Duplicate Detection (Exact + Semantic Token/Bigram Jaccard) */
+function normalizeText(str) {
+  return (str || "").toLowerCase().replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
+}
+
+function tokenSet(str) {
+  const stop = new Set(["the", "is", "of", "in", "to", "a", "an", "and", "or", "for", "on", "by", "with", "which", "what", "who", "under", "law", "court"]);
+  return new Set(normalizeText(str).split(" ").filter(w => w.length > 2 && !stop.has(w)));
+}
+
+function jaccardSimilarity(setA, setB) {
+  if (!setA.size || !setB.size) return 0;
+  let inter = 0;
+  setA.forEach(x => { if (setB.has(x)) inter++; });
+  const union = setA.size + setB.size - inter;
+  return union ? inter / union : 0;
+}
+
+function findDuplicateIssues(bank) {
+  const exactDupes = [];
+  const semanticDupes = [];
+  const seenExact = new Map();
+
+  bank.forEach((q, idx) => {
+    const norm = normalizeText(q.question);
+    if (seenExact.has(norm)) {
+      exactDupes.push([seenExact.get(norm), q.id]);
+    } else {
+      seenExact.set(norm, q.id);
+    }
+
+    const tokensA = tokenSet(q.question);
+    for (let j = idx + 1; j < bank.length; j++) {
+      const other = bank[j];
+      if (normalizeText(other.question) === norm) continue;
+      const sim = jaccardSimilarity(tokensA, tokenSet(other.question));
+      if (sim >= 0.65) {
+        semanticDupes.push({ a: q.id, b: other.id, score: sim.toFixed(2) });
       }
-      const C3 = 'جماعت سوم', C4 = 'جماعت چہارم', C5 = 'جماعت پنجم';
+    }
+  });
 
-      // ---- MATH ----
-      add(C3, 'math', 'SLO-M3-01', ['اعداد کی پہچان', 'Place Value'], 'Easy', m => {
-        const n = ri(123, 987), ds = String(n); if (new Set(ds).size < 3 || ds.includes('0')) return null;
-        const p = ri(0, 2), d = +ds[p], v = d * 10 ** (2 - p);
-        return [X(m, `عدد ${n} میں ${d} کا مقامی عدد (Place Value) کیا ہے؟`, `What is the place value of ${d} in ${n}?`), v, [d, d * 10, d * 100, d * 1000], X(m, `یہاں ${d} کی قیمت ${v} ہے۔`, `Here ${d} is worth ${v}.`)];
-      });
-      add(C3, 'math', 'SLO-M3-05', ['جمع', 'Addition'], 'Easy', m => {
-        const a = ri(100, 600), b = ri(100, 399), r = a + b;
-        return [X(m, `${a} + ${b} کا حاصلِ جمع کیا ہے؟`, `What is ${a} + ${b}?`), r, [r + 10, r - 10, r + 100], `${a} + ${b} = ${r}`];
-      });
-      add(C3, 'math', 'SLO-M3-06', ['تفریق', 'Subtraction'], 'Easy', m => {
-        const a = ri(300, 900), b = ri(100, a - 100), r = a - b;
-        return [X(m, `${a} − ${b} کا جواب کیا ہے؟`, `What is ${a} − ${b}?`), r, [r + 10, r - 10, r + 100], `${a} − ${b} = ${r}`];
-      });
-      add(C3, 'math', 'SLO-M3-08', ['ضرب', 'Multiplication'], 'Medium', m => {
-        const a = ri(2, 9), b = ri(3, 9), r = a * b;
-        return [X(m, `${a} × ${b} کتنے ہوتے ہیں؟`, `What is ${a} × ${b}?`), r, [r + a, r - b, r + b], `${a} × ${b} = ${r}`];
-      });
-      add(C4, 'math', 'SLO-M4-04', ['تقسیم', 'Division'], 'Medium', m => {
-        const b = ri(3, 9), c = ri(4, 12), a = b * c;
-        return [X(m, `${a} ÷ ${b} کا جواب کیا ہے؟`, `What is ${a} ÷ ${b}?`), c, [c + 1, c - 1, c + 2], `${b} × ${c} = ${a}`];
-      });
-      add(C4, 'math', 'SLO-M4-07', ['کسر', 'Fractions'], 'Easy', m => {
-        const n = ri(4, 10), k = ri(1, n - 1); if (k * 2 === n) return null;
-        return [X(m, `ایک روٹی کے ${n} برابر حصے کیے گئے اور ${k} حصے کھا لیے گئے۔ باقی کسر کیا ہے؟`, `A roti is cut into ${n} equal parts and ${k} are eaten. What fraction is left?`), `${n - k}/${n}`, [`${k}/${n}`, `${n - k}/${n + 1}`, `${n}/${n - k}`], `${n} − ${k} = ${n - k}، so ${n - k}/${n}`];
-      });
-      add(C4, 'math', 'SLO-M4-09', ['پیمائش', 'Measurement'], 'Easy', (m, t) => {
-        const u = [['m', 'cm', 100], ['kg', 'g', 1000], ['km', 'm', 1000]][t % 3], x = ri(2, 9), r = x * u[2];
-        return [X(m, `${x} ${u[0]} کتنے ${u[1]} کے برابر ہیں؟`, `How many ${u[1]} are in ${x} ${u[0]}?`), r, [r * 10, r / 10, r + u[2]], `1 ${u[0]} = ${u[2]} ${u[1]}`];
-      });
-      add(C5, 'math', 'SLO-M5-02', ['اضعاف', 'Multiples'], 'Hard', (m, t) => {
-        const P = [[2, 3], [3, 5], [4, 6], [2, 5], [3, 4], [5, 6], [2, 7], [3, 7], [4, 5], [6, 7]][t % 10], [a, b] = P;
-        const l = a * b / gcd(a, b), r = l * ri(1, 2);
-        const w = sh([1, 2, 3, 4, 5, 6, 7, 8, 9].map(k => a * k).filter(v => v % b)).slice(0, 3);
-        return [X(m, `کون سا عدد ${a} اور ${b} دونوں کا مضاعف ہے؟`, `Which number is a multiple of both ${a} and ${b}?`), r, w, `${r} ÷ ${a} & ${r} ÷ ${b}`];
-      });
-      add(C5, 'math', 'SLO-M5-06', ['اعشاریہ', 'Decimals'], 'Medium', m => {
-        const A = ri(11, 99), B = ri(11, 99), S = A + B, f = v => (v / 10).toFixed(1);
-        return [X(m, `${f(A)} + ${f(B)} کا حاصلِ جمع کیا ہے؟`, `What is ${f(A)} + ${f(B)}?`), f(S), [f(S + 1), f(S - 1), f(S + 10)], `${f(A)} + ${f(B)} = ${f(S)}`];
-      });
-      add(C5, 'math', 'SLO-M5-10', ['محیط', 'Perimeter'], 'Medium', m => {
-        const l = ri(4, 15), w = ri(2, l - 1), P = 2 * (l + w);
-        return [X(m, `ایک مستطیل کی لمبائی ${l} cm اور چوڑائی ${w} cm ہے۔ اس کا محیط کیا ہے؟`, `A rectangle is ${l} cm long and ${w} cm wide. What is its perimeter?`), `${P} cm`, [`${l * w} cm`, `${l + w} cm`, `${P + 2} cm`], `2 × (${l} + ${w}) = ${P}`];
-      });
-      add(C5, 'math', 'SLO-M5-12', ['اوسط', 'Average'], 'Hard', m => {
-        const v = ri(10, 40), a = ri(v - 8, v - 1), b = ri(v - 5, v + 5), c = 3 * v - a - b;
-        return [X(m, `اعداد ${a}، ${b} اور ${c} کی اوسط کیا ہے؟`, `What is the average of ${a}, ${b} and ${c}?`), v, [v + 1, v - 1, a + b + c], `(${a}+${b}+${c}) ÷ 3 = ${v}`];
-      });
+  return { exactDupes, semanticDupes };
+}
 
-      // ---- LANGUAGE (word banks) ----
-      const opp = [['دن', 'رات'], ['اچھا', 'برا'], ['بڑا', 'چھوٹا'], ['سچ', 'جھوٹ'], ['گرم', 'ٹھنڈا'], ['اوپر', 'نیچے'], ['دور', 'قریب'], ['خوش', 'غمگین'], ['امیر', 'غریب'], ['نیا', 'پرانا'], ['تیز', 'آہستہ'], ['روشنی', 'اندھیرا']];
-      add(C3, 'urdu', 'SLO-U3-04', ['متضاد الفاظ', 'Opposites'], 'Easy', (m, t) => { const p = opp[t]; if (!p) return null; return [X(m, `"${p[0]}" کا متضاد لفظ کون سا ہے؟`, `What is the opposite (متضاد) of "${p[0]}"?`), p[1], sh(opp.filter(x => x !== p).map(x => x[1])), `${p[0]} ↔ ${p[1]}`]; });
-      const pl = [['کتاب', 'کتابیں'], ['لڑکا', 'لڑکے'], ['لڑکی', 'لڑکیاں'], ['بچہ', 'بچے'], ['چڑیا', 'چڑیاں'], ['کرسی', 'کرسیاں'], ['میز', 'میزیں'], ['گھوڑا', 'گھوڑے'], ['بلی', 'بلیاں'], ['دروازہ', 'دروازے'], ['بوتل', 'بوتلیں'], ['پتا', 'پتے']];
-      add(C3, 'urdu', 'SLO-U3-06', ['واحد جمع', 'Singular & Plural'], 'Medium', (m, t) => { const p = pl[t]; if (!p) return null; return [X(m, `"${p[0]}" کی جمع کیا ہے؟`, `What is the plural (جمع) of "${p[0]}"?`), p[1], sh(pl.filter(x => x !== p).map(x => x[1])), `${p[0]} → ${p[1]}`]; });
-      const syn = [['خوش', 'مسرور'], ['بہادر', 'دلیر'], ['دوست', 'یار'], ['پانی', 'آب'], ['آسمان', 'فلک'], ['سورج', 'آفتاب'], ['چاند', 'قمر'], ['ہوا', 'باد'], ['رات', 'شب'], ['آگ', 'نار']];
-      add(C4, 'urdu', 'SLO-U4-04', ['مترادف الفاظ', 'Synonyms'], 'Easy', (m, t) => { const p = syn[t]; if (!p) return null; return [X(m, `"${p[0]}" کا مترادف کون سا ہے؟`, `Which word is a synonym (مترادف) of "${p[0]}"?`), p[1], sh(syn.filter(x => x !== p).map(x => x[1])), `${p[0]} = ${p[1]}`]; });
-      const ep = [['box', 'boxes'], ['bus', 'buses'], ['dish', 'dishes'], ['church', 'churches'], ['baby', 'babies'], ['city', 'cities'], ['leaf', 'leaves'], ['knife', 'knives'], ['child', 'children'], ['man', 'men'], ['tooth', 'teeth'], ['foot', 'feet']];
-      add(C3, 'english', 'SLO-E3-05', ['Plural Forms', 'Plural Forms'], 'Easy', (m, t) => { const p = ep[t]; if (!p) return null; const w = p[0]; return [X(m, `لفظ "${w}" کی درست جمع کیا ہے؟`, `What is the plural of "${w}"?`), p[1], [w + 's', w + 'es', w + 'en', w + 'ies'], `${w} → ${p[1]}`]; });
-      const ar = [['apple', 'an'], ['orange', 'an'], ['umbrella', 'an'], ['egg', 'an'], ['ant', 'an'], ['hour', 'an'], ['book', 'a'], ['cat', 'a'], ['university', 'a'], ['pen', 'a'], ['house', 'a'], ['elephant', 'an']];
-      add(C3, 'english', 'SLO-E3-07', ['Articles (a / an)', 'Articles (a / an)'], 'Medium', (m, t) => { const p = ar[t]; if (!p) return null; return [X(m, `خالی جگہ پر کریں: "I see ___ ${p[0]}."`, `Fill in the blank: "I see ___ ${p[0]}."`), p[1], ['a', 'an', 'the', 'no article'], X(m, `${p[0]} کی آواز کے مطابق ${p[1]} آئے گا۔`, `By its sound, "${p[0]}" takes "${p[1]}".`)]; });
-      const dg = [['tall', 'taller', 'tallest'], ['small', 'smaller', 'smallest'], ['fast', 'faster', 'fastest'], ['big', 'bigger', 'biggest'], ['happy', 'happier', 'happiest'], ['heavy', 'heavier', 'heaviest']];
-      add(C5, 'english', 'SLO-E5-05', ['Degrees of Adjective', 'Degrees of Adjective'], 'Easy', (m, t) => {
-        const p = dg[t >> 1]; if (!p) return null; const sup = t % 2;
-        return [X(m, `"${p[0]}" کی ${sup ? 'Superlative' : 'Comparative'} ڈگری کیا ہے؟`, `What is the ${sup ? 'superlative' : 'comparative'} degree of "${p[0]}"?`), p[1 + sup], [p[0], p[2 - sup], (sup ? 'most ' : 'more ') + p[0]], `${p[0]} → ${p[1]} → ${p[2]}`];
-      });
+/* Automated Quality Audit */
+function runAuditReport(bank) {
+  const issues = [];
+  const ids = new Set();
 
-      INITIAL_QUESTIONS.push(...out);
-    })();
+  bank.forEach((q, i) => {
+    const label = q.id || `Index-${i}`;
+    if (!q.id || ids.has(q.id)) issues.push(`Duplicate or missing ID at ${label}`);
+    ids.add(q.id);
+    if (!SUBJECTS.includes(q.subject)) issues.push(`Invalid subject "${q.subject}" in ${label}`);
+    if (!q.chapter || !q.topic || !q.question) issues.push(`Missing chapter/topic/question in ${label}`);
+    if (!Array.isArray(q.options) || q.options.length !== 4 || q.options.some(o => !String(o).trim())) {
+      issues.push(`Must have 4 non-empty options in ${label}`);
+    }
+    if (!Number.isInteger(q.correctIndex) || q.correctIndex < 0 || q.correctIndex > 3) {
+      issues.push(`Invalid correctIndex in ${label}`);
+    }
+    if (!q.explanation || q.explanation.trim().length < 15) {
+      issues.push(`Missing or too short explanation in ${label}`);
+    }
+    if (!q.sourceTrend || /past paper|actual paper|leaked/i.test(q.sourceTrend)) {
+      issues.push(`Invalid or unsupported past-paper claim in sourceTrend for ${label}`);
+    }
+  });
 
+  const { exactDupes, semanticDupes } = findDuplicateIssues(bank);
+  return {
+    total: bank.length,
+    meetsTarget: bank.length >= TARGET_MIN_QUESTIONS,
+    schemaErrors: issues,
+    exactDupes,
+    semanticDupes
+  };
+}
 
-const K={Q:'uks_custom_v3',R:'uks_res_v3',W:'uks_wrong_v3',C:'uks_cls_v3',S:'uks_sub_v3'};
-const $=id=>document.getElementById(id);
-const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
-const sv=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const DC=['جماعت سوم','جماعت چہارم','جماعت پنجم'];
-const DS=[{id:'urdu',ur:'اردو',en:'Urdu'},{id:'english',ur:'انگریزی',en:'English'},{id:'math',ur:'ریاضی',en:'Mathematics'},{id:'gk',ur:'واقفیت عامہ',en:'General Knowledge'}];
-const classes=()=>ld(K.C,DC), subjects=()=>ld(K.S,DS), custom=()=>ld(K.Q,[]), allQ=()=>INITIAL_QUESTIONS.concat(custom());
-const L=['A','B','C','D'];
-let st={cls:DC[0],sub:'urdu',med:'urdu',mode:'practice',list:[],i:0,ans:{},wrong:false,t:0,tid:null,t0:0};
-const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function renderAudit() {
+  const rep = runAuditReport(QUESTION_BANK);
+  document.getElementById("audit-output").innerHTML = `
+    <p><strong>Verified Question Count:</strong> <span class="${rep.meetsTarget ? "audit-pass" : "audit-warn"}">${rep.total}</span> (Target minimum: ${TARGET_MIN_QUESTIONS})</p>
+    <p><strong>Schema / Key / Explanation / Trend Audit:</strong> <span class="${rep.schemaErrors.length ? "audit-fail" : "audit-pass"}">${rep.schemaErrors.length === 0 ? "PASS (0 issues)" : rep.schemaErrors.length + " issue(s)"}</span></p>
+    <p><strong>Exact-Text Duplicates:</strong> <span class="${rep.exactDupes.length ? "audit-fail" : "audit-pass"}">${rep.exactDupes.length}</span></p>
+    <p><strong>Semantic Similarity Duplicates (Jaccard ≥ 0.65):</strong> <span class="${rep.semanticDupes.length ? "audit-warn" : "audit-pass"}">${rep.semanticDupes.length}</span></p>
+    ${rep.schemaErrors.length ? `<ul style="margin-top:8px; padding-left:18px; color:var(--red);">${rep.schemaErrors.map(e => `<li>${esc(e)}</li>`).join("")}</ul>` : ""}
+    ${rep.semanticDupes.length ? `<ul style="margin-top:8px; padding-left:18px; color:var(--gold);">${rep.semanticDupes.map(d => `<li>${esc(d.a)} ~ ${esc(d.b)} (similarity: ${d.score})</li>`).join("")}</ul>` : ""}
+  `;
+}
 
-function badges(){$('cnt').textContent=allQ().length+' سوالات';const n=ld(K.W,[]).length;$('nav').querySelector('[data-v=wrong] span').textContent=n}
-function mkNav(){const t=[['home','ہوم'],['wrong','غلط سوالات (<span>0</span>)'],['student','ڈیش بورڈ'],['admin','ایڈمن']];
- $('nav').innerHTML=t.map(x=>`<button data-v="${x[0]}" onclick="show('${x[0]}')">${x[1]}</button>`).join('')}
-function show(v){['home','quiz','result','wrong','student','admin'].forEach(x=>$('v-'+x).classList.toggle('h',x!==v));
- $('nav').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
- if(v==='wrong')rWrong();if(v==='student')rStudent();if(v==='admin')rAdmin();if(v==='home')rHome();window.scrollTo(0,0)}
-function dir(){document.body.classList.toggle('ltr',st.med==='english');document.documentElement.dir=st.med==='english'?'ltr':'rtl'}
-function rHome(){
- $('modes').innerHTML=[['practice','Practice (مشق)'],['mock','Mock (ٹائمر)']].map(m=>`<button class="chip ${st.mode===m[0]?'on':''}" onclick="st.mode='${m[0]}';rHome()">${m[1]}</button>`).join('');
- $('meds').innerHTML=[['urdu','اردو میڈیم'],['english','English Medium']].map(m=>`<button class="chip ${st.med===m[0]?'on':''}" onclick="st.med='${m[0]}';dir();rHome()">${m[1]}</button>`).join('');
- const cs=classes();if(!cs.includes(st.cls))st.cls=cs[0];
- $('cls').innerHTML=cs.map((c,i)=>`<button class="chip ${c===st.cls?'on':''}" onclick="st.cls=classes()[${i}];rHome()">${esc(c)}</button>`).join('');
- const Q=allQ();
- $('subs').innerHTML=subjects().map((s,i)=>{const n=Q.filter(q=>q.class===st.cls&&q.subject===s.id&&q.medium===st.med).length;
-  return `<div class="sub ${st.sub===s.id?'on':''}" onclick="st.sub=subjects()[${i}].id;rHome()"><b>${esc(s.ur)} (${esc(s.en)})</b> <span class="bd">${n} سوالات</span></div>`}).join('')}
-function setup(list,wrong){st.wrong=wrong;st.list=list;st.i=0;st.ans={};st.t0=Date.now();clearInterval(st.tid);
- if(st.mode==='mock'&&!wrong){st.t=Math.max(120,list.length*60);$('tm').classList.remove('h');tick();st.tid=setInterval(()=>{st.t--;tick();if(st.t<=0)submit()},1000)}else $('tm').classList.add('h');
- show('quiz');rQ()}
-function tick(){$('tm').textContent=String(Math.floor(st.t/60)).padStart(2,'0')+':'+String(st.t%60).padStart(2,'0')}
-function start(){let p=allQ().filter(q=>q.class===st.cls&&q.subject===st.sub&&q.medium===st.med);
- if(!p.length)return alert('اس انتخاب کے لیے سوالات موجود نہیں۔ ایڈمن پینل سے شامل کریں۔');
- setup(st.mode==='mock'?shuf(p):p,false)}
-function startWrong(){const w=ld(K.W,[]);if(!w.length)return alert('کوئی غلط سوال محفوظ نہیں۔');st.mode='practice';setup(shuf(w),true)}
-function rQ(){const q=st.list[st.i],n=st.list.length,ch=st.ans[st.i];
- $('qt').textContent=st.wrong?'Wrong Answers Only':st.cls+' — '+(st.med==='urdu'?'اردو میڈیم':'English Medium');
- $('qc').textContent=`سوال ${st.i+1} از ${n}`;$('qtop').textContent=q.topic||'';$('qslo').textContent=q.slo||'';$('qdf').textContent=q.difficulty||'';
- $('qtx').textContent=q.question;
- $('dots').innerHTML=st.list.map((_,i)=>`<button class="${i===st.i?'cur':st.ans[i]!==undefined?'ans':''}" onclick="st.i=${i};rQ()">${i+1}</button>`).join('');
- $('opts').innerHTML=q.options.map((o,i)=>{let c='opt';if(ch===i)c+=' sel';if(st.mode==='practice'&&ch!==undefined){if(i===q.correct)c+=' ok';else if(ch===i)c+=' no'}
-  return `<button class="${c}" onclick="pick(${i})"><b>${L[i]}.</b><span>${esc(o)}</span></button>`}).join('');
- const f=$('fb');if(st.mode==='practice'&&ch!==undefined){f.classList.remove('h');f.innerHTML=`<b>${ch===q.correct?'درست! شاباش':'غلط جواب'}</b> — ${L[q.correct]}. ${esc(q.options[q.correct])}<p>${esc(q.explanation||'')}</p>`}else f.classList.add('h')}
-function pick(i){st.ans[st.i]=i;rQ()}
-function go(d){const j=st.i+d;if(j>=0&&j<st.list.length){st.i=j;rQ()}}
-function submit(){clearInterval(st.tid);let ok=0,bad=0,un=0;const weak={};let w=ld(K.W,[]);const ids=new Set(w.map(x=>x.id));
- st.list.forEach((q,i)=>{const a=st.ans[i],t=q.topic||'عمومی';
-  if(a===undefined){un++;weak[t]=(weak[t]||0)+1}else if(a===q.correct){ok++;if(st.wrong)ids.delete(q.id)}else{bad++;weak[t]=(weak[t]||0)+1;if(!ids.has(q.id)){w.push(q);ids.add(q.id)}}});
- sv(K.W,w.filter(x=>ids.has(x.id)));const n=st.list.length,pc=n?Math.round(ok/n*100):0;
- const r={date:new Date().toLocaleDateString('en-CA'),name:$('sname').value.trim()||'طالب علم',cls:st.wrong?'مختلف':st.cls,sub:st.wrong?'Wrong Answers':st.sub,med:st.med,ok,n,pc};
- const h=ld(K.R,[]);h.unshift(r);sv(K.R,h);badges();
- $('rs').innerHTML=`<p><b>${esc(r.name)}</b> — ${esc(r.cls)} / ${esc(r.sub)}</p><p>نمبر: <b>${ok}/${n}</b> | درست: ${ok} | غلط: ${bad} | غیر حل شدہ: ${un} | ${pc}%</p>`;
- $('rb').style.width=pc+'%';const we=Object.entries(weak);
- $('weak').innerHTML=we.length?'<b>کمزور موضوعات:</b> '+we.map(x=>`<span class="bd r">${esc(x[0])} (${x[1]})</span>`).join(''):'<b>بہترین کارکردگی!</b>';
- $('rd').innerHTML=st.list.map((q,i)=>{const a=st.ans[i];return `<div class="c" style="border-inline-start:5px solid ${a===q.correct?'var(--ok)':'var(--d)'}"><p><b>${i+1}.</b> ${esc(q.question)}</p><p>آپ کا جواب: ${a!==undefined?L[a]+'. '+esc(q.options[a]):'—'}</p><p style="color:var(--ok)">درست: ${L[q.correct]}. ${esc(q.options[q.correct])}</p><p style="font-size:.85rem;color:var(--m)">${esc(q.explanation||'')}</p></div>`}).join('');
- show('result')}
-function rWrong(){const w=ld(K.W,[]);$('wl').innerHTML=w.length?w.map((q,i)=>`<div class="c"><span class="bd">${esc(q.class)}</span><span class="bd w2">${esc(q.topic||'')}</span><p><b>${i+1}. ${esc(q.question)}</b></p><p style="color:var(--ok)">${L[q.correct]}. ${esc(q.options[q.correct])}</p><p style="font-size:.85rem">${esc(q.explanation||'')}</p></div>`).join(''):'<p>کوئی غلط سوال نہیں۔</p>'}
-function rStudent(){const r=ld(K.R,[]),n=r.length;
- $('stats').innerHTML=[[n,'ٹیسٹ'],[(n?Math.max(...r.map(x=>x.pc)):0)+'%','بہترین'],[(n?Math.round(r.reduce((s,x)=>s+x.pc,0)/n):0)+'%','اوسط'],[ld(K.W,[]).length,'غلط سوالات']].map(x=>`<div class="c" style="text-align:center;margin:0"><h3>${x[0]}</h3>${x[1]}</div>`).join('');
- $('hist').innerHTML=n?r.map(x=>`<tr><td>${x.date}</td><td>${esc(x.name)}</td><td>${esc(x.cls)}</td><td>${esc(x.sub)}</td><td>${x.med}</td><td>${x.ok}/${x.n}</td><td><b>${x.pc}%</b></td></tr>`).join(''):'<tr><td colspan="7">کوئی ریکارڈ نہیں۔</td></tr>'}
-function unlock(){if($('pin').value.trim()==='1234'){$('lock').classList.add('h');$('adm').classList.remove('h');rAdmin()}else alert('غلط پاس کوڈ')}
-function rAdmin(){$('aC').innerHTML=classes().map(c=>`<option>${esc(c)}</option>`).join('');$('aS').innerHTML=subjects().map(s=>`<option value="${s.id}">${esc(s.ur)}</option>`).join('');
- const Q=allQ();$('acount').textContent=Q.length;const cov={};Q.forEach(q=>{const k=q.class+' | '+q.slo;cov[k]=cov[k]||{urdu:0,english:0};if(cov[k][q.medium]!==undefined)cov[k][q.medium]++});
- const lo=Object.entries(cov).filter(([k,v])=>v.urdu<10||v.english<10);
- $('cov').innerHTML=`<span class="bd">${Object.keys(cov).length} SLOs</span> <span class="bd w2">${lo.length} میں 10 سے کم سوالات (فی میڈیم)</span>`;
- $('atb').innerHTML=Q.slice(0,150).map((q,i)=>`<tr><td>${i+1}</td><td>${esc(q.slo||'')}</td><td>${q.medium}</td><td>${esc(q.question)}</td><td>${String(q.id).startsWith('g_')?'':`<button class="btn d s" onclick="del('${q.id}')">حذف</button>`}</td></tr>`).join('')}
-function addCls(){const v=$('ncls').value.trim();if(!v)return;const c=classes();if(!c.includes(v)){c.push(v);sv(K.C,c)}$('ncls').value='';rAdmin()}
-function addSub(){const v=$('nsub').value.trim();if(!v)return;const s=subjects();s.push({id:'s'+Date.now(),ur:v,en:v});sv(K.S,s);$('nsub').value='';rAdmin()}
-function addQ(){const o=[0,1,2,3].map(i=>$('o'+i).value.trim()),q=$('aQ').value.trim();if(!q||o.some(x=>!x))return alert('سوال اور چاروں آپشن درج کریں۔');
- const c=custom();c.unshift({id:'c'+Date.now(),class:$('aC').value,subject:$('aS').value,medium:$('aM').value,topic:$('aT').value.trim()||'عمومی',slo:$('aL').value.trim()||'SLO-CUSTOM',difficulty:$('aD').value,question:q,options:o,correct:+$('aK').value,explanation:$('aE').value.trim()});
- sv(K.Q,c);['aQ','o0','o1','o2','o3','aE'].forEach(x=>$(x).value='');rAdmin();badges();alert('شامل ہو گیا۔')}
-function imp(){const c=custom();let n=0;$('csv').value.split(/\r?\n/).forEach((l,i)=>{const p=l.split(',').map(x=>x.trim());if(p.length>=12){const k=+p[11];c.unshift({id:'c'+Date.now()+'_'+i,class:p[0],subject:p[1],medium:p[2]==='english'?'english':'urdu',topic:p[3]||'عمومی',slo:p[4]||'SLO',difficulty:p[5]||'Medium',question:p[6],options:p.slice(7,11),correct:[0,1,2,3].includes(k)?k:0,explanation:p[12]||''});n++}});sv(K.Q,c);rAdmin();badges();alert(n+' سوالات امپورٹ ہوئے۔')}
-function del(id){sv(K.Q,custom().filter(q=>q.id!==id));rAdmin();badges()}
-function bak(){const b=new Blob([JSON.stringify({custom:custom(),results:ld(K.R,[]),classes:classes(),subjects:subjects()},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='urdu-ka-shajra-backup.json';a.click()}
-function reset(){if(!confirm('تمام کسٹم ڈیٹا اور نتائج حذف ہوں گے۔ جاری رکھیں؟'))return;Object.values(K).forEach(k=>localStorage.removeItem(k));badges();rHome();rAdmin()}
-mkNav();badges();dir();show('home');
+function runAuditAndSwitch() {
+  showView("audit");
+  renderAudit();
+}
+
+function importCustomQuestions() {
+  const raw = document.getElementById("json-import-box").value.trim();
+  const statusEl = document.getElementById("import-status");
+  if (!raw) {
+    statusEl.innerHTML = `<span class="audit-fail">Paste valid JSON first.</span>`;
+    return;
+  }
+  let parsed;
+  try {
+    parsed = JSON.parse(raw);
+  } catch (err) {
+    statusEl.innerHTML = `<span class="audit-fail">JSON parse error: ${esc(err.message)}</span>`;
+    return;
+  }
+  const incoming = Array.isArray(parsed) ? parsed : [parsed];
+  let added = 0;
+  const skipped = [];
+
+  incoming.forEach(item => {
+    const check = runAuditReport([item]);
+    if (check.schemaErrors.length) {
+      skipped.push(`${item.id || "item"}: ${check.schemaErrors.join("; ")}`);
+      return;
+    }
+    const candidateBank = [...QUESTION_BANK, item];
+    const dupes = findDuplicateIssues(candidateBank);
+    const hasExact = dupes.exactDupes.some(pair => pair.includes(item.id));
+    const hasSem = dupes.semanticDupes.some(pair => pair.a === item.id || pair.b === item.id);
+    if (hasExact || hasSem) {
+      skipped.push(`${item.id}: flagged by exact or semantic duplicate check`);
+      return;
+    }
+    QUESTION_BANK.push(item);
+    state.customQuestions.push(item);
+    added++;
+  });
+
+  saveState();
+  renderAudit();
+  statusEl.innerHTML = `<span class="audit-pass">Added ${added} question(s).</span>${skipped.length ? `<div class="audit-warn" style="margin-top:6px;">Skipped: ${esc(skipped.join(" | "))}</div>` : ""}`;
+}
+
+function exportBankJSON() {
+  navigator.clipboard?.writeText(JSON.stringify(QUESTION_BANK, null, 2));
+  alert(`Copied ${QUESTION_BANK.length} questions as formatted JSON to clipboard (if permitted by browser).`);
+}
+
+function shuffle(arr) {
+  return arr.map(x => ({ x, r: Math.random() })).sort((a, b) => a.r - b.r).map(o => o.x);
+}
+
+function esc(str) {
+  return String(str ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]));
+}
+
+function escJs(str) {
+  return String(str ?? "").replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+}
+
+/* Init */
+populateSubjectSelect();
+refreshKPIs();
+renderDictionary();
 </script>
 </body>
 </html>
